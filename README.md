@@ -1,4 +1,4 @@
-# 🏥 Why Do Patients Miss Medical Appointments?
+﻿# 🏥 Why Do Patients Miss Medical Appointments?
 
 Exploratory analysis of **100K+ medical appointments in Brazil**. Which patient factors relate to a no-show, and which don't?
 
@@ -65,8 +65,8 @@ flowchart LR
 ## How to run
 
 ```bash
-git clone https://github.com/nourhanshaaban233-hub/medical-appointment-no-show-analysis.git
-cd medical-appointment-no-show-analysis
+git clone https://github.com/nourhanshaaban233-hub/patient-appointment-no-show-analysis.git
+cd patient-appointment-no-show-analysis
 pip install pandas numpy matplotlib seaborn scipy squarify jupyterlab
 jupyter lab notebooks/no_show_analysis_revised.ipynb
 ```
