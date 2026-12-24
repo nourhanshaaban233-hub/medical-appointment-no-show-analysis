@@ -1,9 +1,11 @@
 # 🏥 Why Do Patients Miss Medical Appointments?
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img src="assets/overview-light.svg" width="100%" alt="Share of missed appointments by age, in Brazil. Missed appointments by age group: 20.5% for 0 to 12, 26.1% for 13 to 18, 24.7% for 19 to 30, 21.4% for 31 to 45, 17.8% for 46 to 60, 14.9% for 61 to 75 and 16.1% for 76 and over. 1 in 5 appointments is missed. 110,526 appointments studied.">
+  <img src="assets/overview-light.svg" width="480" alt="Share of missed appointments by age, in Brazil. Missed appointments by age group: 20.5% for 0 to 12, 26.1% for 13 to 18, 24.7% for 19 to 30, 21.4% for 31 to 45, 17.8% for 46 to 60, 14.9% for 61 to 75 and 16.1% for 76 and over. 1 in 5 appointments is missed. 110,526 appointments studied.">
 </picture>
+</p>
 
 One in five appointments is missed. This study of 110,526 appointments in Brazil shows who misses them most, and which common explanations do not hold.
 
